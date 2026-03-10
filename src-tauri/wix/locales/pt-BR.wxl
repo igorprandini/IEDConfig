@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WixLocalization Culture="pt-BR" xmlns="http://schemas.microsoft.com/wix/2006/localization">
+  
+  <String Id="LaunchApp">Executar o Aplicativo</String>
+  <String Id="DowngradeErrorMessage">Uma versão mais recente do [ProductName] já está instalada.</String>
+  <String Id="PathEnvVarFeature">Adicionar o local de instalação do executável do [ProductName] à variável de ambiente PATH.</String>
+  <String Id="InstallAppFeature">Instalar o Aplicativo [ProductName]</String>
+
+  <String Id="CustomExitText">O assistente de instalação concluiu a instalação de [ProductName]. Clique em Concluir para sair.</String>
+  
+  <String Id="WelcomeDlgTitle">{\WixUI_Font_Bigger}Bem-vindo ao Assistente de Instalação do [ProductName]</String>
+  <String Id="WelcomeDlgDescription">Este assistente irá instalar [ProductName] em seu computador. Para continuar, clique em Próximo.</String>
+
+</WixLocalization>
